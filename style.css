@@ -1,0 +1,37 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f6f6f8, #18181b);
+  --paper: light-dark(#ffffff, #232328);
+  --primary: light-dark(#1d1d22, #f2f2f5);
+  --secondary: light-dark(#5d5d66, #b4b4bd);
+  --line: light-dark(rgb(35 35 46 / 12%), rgb(240 240 255 / 14%));
+  --line-strong: light-dark(rgb(35 35 46 / 26%), rgb(240 240 255 / 28%));
+  --fill: light-dark(rgb(35 35 46 / 6%), rgb(240 240 255 / 8%));
+  --fill-hover: light-dark(rgb(35 35 46 / 10%), rgb(240 240 255 / 13%));
+  --ok: light-dark(#1f7a44, #6fd39a);
+  --warn: light-dark(#9a5b00, #f0b45a);
+}
+* { box-sizing: border-box; }
+*:focus, *:focus-visible { outline: none; }
+body { margin: 0; background: var(--bg); color: var(--primary); font: 15px/1.55 system-ui, -apple-system, "PingFang TC", sans-serif; }
+main { max-width: 560px; margin: 0 auto; padding: 20px 16px; display: grid; gap: 16px; }
+header { display: flex; align-items: center; gap: 8px; }
+h1 { font-size: 20px; margin: 0; }
+h2 { font-size: 15px; margin: 0 0 12px; }
+.intro { margin: 0; color: var(--secondary); font-size: 13px; }
+.status { margin: 0; padding: 8px 12px; border-radius: 10px; background: var(--fill); font-size: 13px; }
+.status[data-state=ok] { color: var(--ok); }
+.status[data-state=missing] { color: var(--warn); }
+.card { padding: 16px; border-radius: 20px; background: var(--paper); border: 1px solid var(--line); }
+form { display: grid; gap: 12px; }
+label { display: grid; gap: 4px; font-size: 13px; color: var(--secondary); }
+input, textarea { width: 100%; padding: 8px 12px; border-radius: 10px; border: 1px solid var(--line-strong); background: transparent; color: var(--primary); font: inherit; }
+textarea { resize: vertical; }
+button { justify-self: start; padding: 8px 16px; border: 0; border-radius: 10px; background: var(--primary); color: var(--paper); font: inherit; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+.log ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 13px; }
+.log li { padding: 8px 12px; border-radius: 10px; background: var(--fill); overflow-wrap: anywhere; }
+.log li.empty { background: none; padding: 0; color: var(--secondary); }
+.log li.error { color: var(--warn); }
+footer { font-size: 12px; color: var(--secondary); }
+footer a { color: inherit; }

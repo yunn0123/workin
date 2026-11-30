@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>workIn 快速加入</title>
+<meta name="description" content="讓瀏覽器裡的 AI 把待辦和筆記加進你電腦上的 workIn。這個網頁不儲存、也不讀取任何資料。">
+<link rel="icon" href="workin.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <img src="workin.svg" alt="" width="28" height="28">
+    <h1>workIn 快速加入</h1>
+  </header>
+  <p class="intro">這一頁把待辦和筆記交給你電腦上的 workIn 擴充功能保存。網頁本身不存任何資料，也讀不到你的 workIn。</p>
+  <p id="status" class="status" role="status" data-state="checking">正在尋找 workIn 擴充功能…</p>
+
+  <section class="card">
+    <h2 id="todo-heading">加入待辦</h2>
+    <form id="add-todo" aria-labelledby="todo-heading">
+      <label>待辦內容<input id="todo-title" name="title" type="text" required maxlength="300" autocomplete="off" placeholder="例如：週五前寄報價單給 Amy"></label>
+      <label>相關網址（可省略）<input id="todo-url" name="url" type="url" maxlength="2000" autocomplete="off" placeholder="https://"></label>
+      <button type="submit" id="todo-submit">加入待辦</button>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2 id="note-heading">加入筆記</h2>
+    <form id="add-note" aria-labelledby="note-heading">
+      <label>筆記內容<textarea id="note-text" name="text" required maxlength="5000" rows="5" placeholder="要記下的重點"></textarea></label>
+      <label>來源網址（可省略）<input id="note-url" name="sourceUrl" type="url" maxlength="2000" autocomplete="off" placeholder="https://"></label>
+      <button type="submit" id="note-submit">加入筆記</button>
+    </form>
+  </section>
+
+  <section class="log" aria-labelledby="log-heading">
+    <h2 id="log-heading">這次加入的</h2>
+    <ul id="log"><li class="empty">還沒有</li></ul>
+  </section>
+
+  <footer><a href="privacy.html">隱私權政策</a></footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
