@@ -1,5 +1,3 @@
-<p align="center"><img src="workin.svg" width="72" height="72" alt=""></p>
-
 <h1 align="center">workIn</h1>
 
 <p align="center"><b>Everything you check each day, waiting in your new tab</b></p>

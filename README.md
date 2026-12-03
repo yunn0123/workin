@@ -1,5 +1,3 @@
-<p align="center"><img src="workin.svg" width="72" height="72" alt=""></p>
-
 <h1 align="center">workIn</h1>
 
 <p align="center"><b>每天要看的東西，打開新分頁就在那裡</b></p>
