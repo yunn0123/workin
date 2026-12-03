@@ -1,16 +1,133 @@
 <!doctype html>
 <html lang="zh-Hant">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>workIn 隱私權政策</title><link rel="stylesheet" href="style.css"></head>
-<body><main>
-<h1>workIn 隱私權政策</h1>
-<p>草稿，正式上架前會更新。</p>
-<section class="card">
-<h2>資料存在哪裡</h2>
-<p>workIn 的待辦、筆記、版面與設定都存在你電腦上的瀏覽器擴充功能裡。workIn 沒有自己的伺服器，也不收集使用資料。</p>
-<h2>連接 Google 時</h2>
-<p>你選擇連接 Google 後，workIn 直接從你的瀏覽器讀寫你的 Google Tasks、Google 日曆與 Gmail 收件匣摘要。這些資料只在你的瀏覽器中顯示，不會傳給開發者或第三方。你可以隨時在 workIn 設定中中斷連接。</p>
-<h2>這個網站</h2>
-<p>本網站（快速加入頁）只把你或瀏覽器中的 AI 輸入的待辦與筆記，交給同一個瀏覽器中的 workIn 擴充功能。網站不儲存、不記錄、也讀不到你的 workIn 資料。</p>
-</section>
-<footer><a href="./">回到快速加入</a></footer>
-</main></body></html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隱私權政策｜workIn</title>
+<meta name="description" content="workIn Chrome 擴充功能的隱私權政策：會處理哪些資料、存在哪裡、如何使用 Google 使用者資料。">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="zh-Hant" href="https://yunn0123.github.io/workin/privacy.html">
+<link rel="alternate" hreflang="en" href="https://yunn0123.github.io/workin/en/privacy.html">
+<link rel="icon" href="workin.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="workIn 首頁"><span class="logo" aria-hidden="true"></span>workIn</a>
+    <nav class="head-nav" aria-label="主要">
+      <a href="terms.html">使用條款</a>
+      <span class="lang" role="group" aria-label="語言">
+        <a href="privacy.html" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">中文</a>
+        <a href="en/privacy.html" lang="en" hreflang="en">English</a>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main class="doc">
+  <h1>隱私權政策</h1>
+  <p class="meta">生效日期：<span class="ask">待 owner 確認</span>・最後更新：2026 年 12 月 2 日</p>
+  <p class="draft">草稿，請 owner 確認。標成黃底的地方需要 owner 補上或確認。</p>
+
+  <h2 id="summary">重點摘要</h2>
+  <ul>
+    <li><strong>workIn 沒有自己的伺服器。</strong>你的待辦、筆記和設定都存在你電腦上 Chrome 的擴充功能儲存空間（chrome.storage），我們看不到。</li>
+    <li><strong>連接 Google 是選擇性的。</strong>連接後，workIn 由你的瀏覽器直接向 Google 讀取日曆與 Google Tasks，資料只在你的瀏覽器裡顯示，不會傳到我們或任何第三方。</li>
+    <li><strong>讀取通訊網站分頁只為了找出待回覆訊息。</strong>只有在你開著 Slack、Messenger 等網頁時，workIn 才讀取畫面上的未讀標記與對話預覽，不讀完整聊天紀錄。</li>
+    <li><strong>我們不收集、不分析、不販售任何資料</strong>，也沒有廣告或追蹤工具。</li>
+  </ul>
+
+  <h2 id="who">我們是誰</h2>
+  <p>workIn 是由 <span class="ask">開發者名稱（個人或公司）</span> 開發的 Chrome 擴充功能（以下稱「workIn」或「我們」）。本政策說明 workIn 擴充功能與本網站（yunn0123.github.io/workin）如何處理資料。</p>
+
+  <h2 id="data">workIn 會處理哪些資料</h2>
+  <p>以下所有資料都只在你的瀏覽器裡處理和保存，除了表格中註明「直接傳給 Google」的項目之外，不會離開你的電腦。</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">資料</th><th scope="col">用途</th><th scope="col">存在哪裡</th></tr></thead>
+      <tbody>
+        <tr><td>你輸入的內容</td><td>待辦、筆記、分頁標籤、版面配置、設定與你選的背景圖片</td><td>chrome.storage（本機）</td></tr>
+        <tr><td>開著的分頁資訊</td><td>分頁的標題、網址與網站圖示，用來顯示和整理分頁清單、切換或關閉分頁</td><td>只在記憶體中使用；你貼的網站標籤存在本機</td></tr>
+        <tr><td>通訊網站分頁的畫面內容</td><td>在 Slack、Messenger，以及你自己加入待回覆的網站開著時，讀取側欄或對話列表上的未讀標記、對話名稱與最新一則訊息預覽，用來產生待回覆清單</td><td>只在記憶體中使用；你按的「完成」「稍後」「忽略」狀態存在本機</td></tr>
+        <tr><td>播放中的影音分頁</td><td>讀取曲名、封面、播放進度，讓你在新分頁控制播放</td><td>只在記憶體中使用</td></tr>
+        <tr><td>懸浮按鈕</td><td>在一般網頁（http／https）右側顯示一顆 workIn 按鈕，點開後可使用你選的 widget。按鈕只放在頁面上，不讀取網頁內容。可在設定中關閉</td><td>按鈕位置、是否開啟，以及面板要顯示哪些 widget，存在 chrome.storage（本機）</td></tr>
+        <tr><td>書籤</td><td>在新分頁上方顯示你的書籤列</td><td>不另外保存，直接讀取 Chrome 書籤</td></tr>
+        <tr><td>網站使用時間（預設關閉）</td><td>你在設定中開啟後，記錄每天在各網站（網域）停留的時間，只用來排序分頁和顯示給你看</td><td>chrome.storage（本機），可隨時清除</td></tr>
+        <tr><td>右鍵選單選取的內容</td><td>你在網頁上選取文字並按右鍵「加入待辦／筆記／日曆」時，保存選取的文字與該網頁網址</td><td>本機；選擇加入 Google 日曆或 Google Tasks 時直接傳給 Google</td></tr>
+        <tr><td>搜尋框輸入的文字</td><td>在 workIn 的搜尋框打字時，文字會送到 Google 的搜尋建議服務以顯示建議字詞（和 Chrome 網址列的做法相同）；按下搜尋則交給 Google 搜尋或你的預設搜尋引擎</td><td>直接傳給 Google，workIn 不保存</td></tr>
+        <tr><td>Google 帳號資料（選擇性）</td><td colspan="2">見下方「Google 使用者資料」</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="google">Google 使用者資料</h2>
+  <p>只有在你按下「連接 Google」並在 Google 的授權畫面同意後，workIn 才會存取你的 Google 帳號。登入透過 Chrome 的 identity 功能進行，workIn 不會看到你的 Google 密碼。</p>
+  <h3>存取的範圍與用途</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th scope="col">權限</th><th scope="col">workIn 用來做什麼</th></tr></thead>
+      <tbody>
+        <tr><td>基本資料（openid、email）</td><td>顯示你連接的是哪個帳號，並在之後自動續用同一個帳號</td></tr>
+        <tr><td>Google 日曆（唯讀）</td><td>在日曆 widget 顯示你的行程</td></tr>
+        <tr><td>Google 日曆行程（新增）</td><td>只有在你第一次使用「加入日曆」時才會另外詢問，用來把你選取的內容建立成行程</td></tr>
+        <tr><td>Google Tasks（讀寫）</td><td>顯示你的 Google Tasks，並在你新增、編輯、勾選完成或刪除待辦時同步回 Google</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h3>如何保存、分享</h3>
+  <ul>
+    <li>Google 資料由你的瀏覽器直接向 Google API 讀取，只在你的瀏覽器中顯示和使用。<strong>不會傳送到我們的伺服器（我們沒有伺服器），也不會分享給任何第三方。</strong></li>
+    <li>Google 發出的存取權杖（access token）只存在瀏覽器的工作階段記憶體（chrome.storage.session），關閉瀏覽器就會清除。本機只保存你的帳號 email 與已同意的權限清單，用來下次自動連接。</li>
+    <li>我們不會把 Google 資料用於廣告、建立使用者輪廓、信用評估，也不會用來訓練任何 AI 或機器學習模型。</li>
+    <li>沒有任何人會閱讀你的 Google 資料。</li>
+  </ul>
+  <h3>Limited Use 聲明</h3>
+  <div class="callout">
+    <p lang="en">workIn's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. The use of information received from Google APIs will also adhere to the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</p>
+    <p>workIn 使用及傳輸從 Google API 取得的資訊時，會遵守《Google API 服務使用者資料政策》與《Chrome 線上應用程式商店使用者資料政策》，包括其中的「有限使用」（Limited Use）規定。</p>
+  </div>
+  <h3>中斷連接</h3>
+  <p>你可以隨時在 workIn 設定中中斷 Google 連接，workIn 會撤銷存取權杖並刪除本機保存的帳號資訊。你也可以到 <a href="https://myaccount.google.com/permissions">Google 帳戶的「第三方應用程式」頁面</a>移除 workIn 的存取權。</p>
+
+  <h2 id="share">我們不會做的事</h2>
+  <ul>
+    <li>不販售、出租或交換你的任何資料。</li>
+    <li>不把資料傳到 workIn 自己的伺服器，也不使用分析、廣告或追蹤服務。</li>
+    <li>不把資料用於與 workIn 單一用途（在新分頁整理你的分頁、訊息、行程、待辦與筆記）無關的目的。</li>
+  </ul>
+  <p>workIn 只會直接連到你選擇使用的服務：Google（日曆、Tasks、搜尋建議）。這些服務如何處理資料，依各自的隱私權政策。</p>
+
+  <h2 id="delete">保存期間與刪除</h2>
+  <ul>
+    <li>本機資料會一直保存在你的瀏覽器，直到你刪除。你可以在 workIn 裡刪除待辦、筆記、清除使用時間紀錄。</li>
+    <li>移除 workIn 擴充功能時，Chrome 會一併刪除 workIn 存在本機的所有資料。</li>
+    <li>待回覆清單中「已完成」的標記會在 60 天後自動清除。</li>
+  </ul>
+
+  <h2 id="site">本網站</h2>
+  <p>本網站是放在 GitHub Pages 上的靜態網頁，沒有使用 cookie、分析工具或第三方字型，也不收集你輸入的任何資料。GitHub 作為網站主機，可能依其<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">隱私權聲明</a>記錄訪客 IP 等技術資訊。</p>
+
+  <h2 id="children">兒童</h2>
+  <p>workIn 不以 13 歲以下兒童為對象，也不會刻意處理兒童的個人資料。</p>
+
+  <h2 id="changes">政策變更</h2>
+  <p>如果 workIn 處理資料的方式改變，我們會更新本頁並修改上方的「最後更新」日期。重大變更（例如需要新的資料權限）會在擴充功能更新時另外告知。</p>
+
+  <h2 id="contact">聯絡我們</h2>
+  <p>對本政策有任何問題，請寄信到 <span class="ask">聯絡信箱，待 owner 提供</span>。</p>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>© 2026 workIn</span>
+    <nav aria-label="頁尾">
+      <a href="./">首頁</a>
+      <a href="privacy.html">隱私權政策</a>
+      <a href="terms.html">使用條款</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

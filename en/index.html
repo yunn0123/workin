@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>workIn · Your new tab, ready for work</title>
+<meta name="description" content="workIn is a Chrome extension that turns your new tab into a workspace: organized tabs, unanswered Slack and Messenger messages, Google Calendar and to-dos, and notes on one page. Your data stays in your browser.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f7f7f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141416" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="workIn · Your new tab, ready for work">
+<meta property="og:description" content="Organized tabs, unanswered messages, your calendar and to-dos, and notes, every time you open a new tab.">
+<meta property="og:image" content="https://yunn0123.github.io/workin/img/en/hero-light.png">
+<link rel="alternate" hreflang="zh-Hant" href="https://yunn0123.github.io/workin/">
+<link rel="alternate" hreflang="en" href="https://yunn0123.github.io/workin/en/">
+<link rel="icon" href="../workin.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="workIn home"><span class="logo" aria-hidden="true"></span>workIn</a>
+    <nav class="head-nav" aria-label="Main">
+      <a href="#features" class="hide-sm">Features</a>
+      <a href="privacy.html" class="hide-sm">Privacy</a>
+      <span class="lang" role="group" aria-label="Language">
+        <a href="../" lang="zh-Hant" hreflang="zh-Hant">中文</a>
+        <a href="./" lang="en" hreflang="en" aria-current="page">English</a>
+      </span>
+      <!-- Chrome Web Store link goes here once the listing is live; remove aria-disabled at the same time. -->
+      <a class="btn btn-sm hide-xs" href="#install" data-store-link>Add to Chrome</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h1>Everything you check each day, waiting in your new tab</h1>
+      <p class="lede">workIn is a Chrome extension that turns your new tab into a workspace. Your open tabs, unanswered messages, today’s schedule and to-dos, and quick notes, all on one page.</p>
+      <div class="cta" id="install">
+        <a class="btn" href="#install" data-store-link aria-disabled="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+          Add to Chrome
+        </a>
+        <p class="cta-note">Coming soon to the Chrome Web Store · Free</p>
+      </div>
+    </div>
+    <div class="shot-hero">
+      <div class="shot-frame">
+        <picture>
+          <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="../img/en/hero-narrow-dark.png">
+          <source media="(max-width: 640px)" srcset="../img/en/hero-narrow-light.png">
+          <source media="(prefers-color-scheme: dark)" srcset="../img/en/hero-dark.png">
+          <img src="../img/en/hero-light.png" width="2880" height="734" alt="The workIn new tab: from left, unanswered messages, a to-do list, open tabs sorted by label, and a page of Markdown notes.">
+        </picture>
+      </div>
+      <p class="shot-caption">Messages and to-dos shown are sample content.</p>
+    </div>
+  </section>
+
+  <div class="features wrap" id="features">
+    <section class="feature" aria-labelledby="f-tabs">
+      <div class="feature-text">
+        <h2 id="f-tabs">Find any tab, however many are open</h2>
+        <p>Every open tab sits in one list. Give a site a label like Work, Daily or Contacts once, and its tabs sort themselves from then on.</p>
+        <ul>
+          <li>Click to jump to a tab, or close the ones you’re done with</li>
+          <li>Name and color your labels however you like</li>
+        </ul>
+      </div>
+      <div class="shot-frame">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="../img/en/tabs-dark.png">
+          <img src="../img/en/tabs-light.png" width="696" height="696" loading="lazy" alt="The tabs widget: five open tabs sorted under Work, Daily and Contacts labels, each with a label and a close button.">
+        </picture>
+      </div>
+    </section>
+
+    <section class="feature" aria-labelledby="f-replies">
+      <div class="feature-text">
+        <h2 id="f-replies">Every unanswered message in one place</h2>
+        <p>Stop opening app after app to check. workIn gathers unread messages into a single reply list. Mark one Done once you’ve answered, push it to Later, or turn it into a to-do.</p>
+        <div class="sources" aria-label="Supported sources">
+          <span>Slack</span><span>Messenger</span><span>Sites you add</span>
+        </div>
+        <ul>
+          <li>Slack and Messenger: keep them open in the same browser and workIn picks them up</li>
+          <li>Other messaging sites: add them to the reply list, and workIn spots new messages from the unread markers on the page</li>
+        </ul>
+      </div>
+      <div class="shot-frame">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="../img/en/replies-dark.png">
+          <img src="../img/en/replies-light.png" width="696" height="696" loading="lazy" alt="The reply list widget: two unread Messenger messages, each with Done, Later and Make to-do buttons.">
+        </picture>
+      </div>
+    </section>
+
+    <section class="feature" aria-labelledby="f-plan">
+      <div class="feature-text">
+        <h2 id="f-plan">Today’s schedule and to-dos at a glance</h2>
+        <p>Connect Google to see your calendar by month, week or list. Keep to-dos in your browser, or sync them with Google Tasks.</p>
+        <ul>
+          <li>Type “Send the quote to Amy tomorrow 6pm” and the date and time fill themselves in</li>
+          <li>Select text on any page and right-click to add it to your to-dos or calendar</li>
+        </ul>
+      </div>
+      <div class="shot-frame">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="../img/en/todos-dark.png">
+          <img src="../img/en/todos-light.png" width="696" height="696" loading="lazy" alt="The to-do widget: three open to-dos due today at 18:00, tomorrow and Sunday, Dec 6, and one finished.">
+        </picture>
+      </div>
+    </section>
+
+    <section class="feature" aria-labelledby="f-note">
+      <div class="feature-text">
+        <h2 id="f-note">Write it down the moment it comes to you</h2>
+        <p>A notebook lives right on your new tab. Write in Markdown and it saves as you type. Split it into pages, and export any page as a .md file.</p>
+        <ul>
+          <li>Headings, lists and bold text show formatted as you write</li>
+          <li>Right-click on any page to add the selected text to your notes</li>
+        </ul>
+      </div>
+      <div class="shot-frame">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="../img/en/note-dark.png">
+          <img src="../img/en/note-light.png" width="696" height="696" loading="lazy" alt="The notes widget: a page of Markdown notes titled Weekly sync.">
+        </picture>
+      </div>
+    </section>
+  </div>
+
+  <section class="promise wrap" aria-labelledby="privacy-heading">
+    <div class="inner">
+      <h2 id="privacy-heading">Your data stays in your browser</h2>
+      <dl>
+        <div>
+          <dt>No account, and no servers of ours</dt>
+          <dd>Your to-dos, notes and settings live in Chrome on your own computer.</dd>
+        </div>
+        <div>
+          <dt>Google data is used only in your browser</dt>
+          <dd>Your browser reads Calendar and Google Tasks directly from Google. Nothing passes through anyone else.</dd>
+        </div>
+        <div>
+          <dt>No tracking, no selling</dt>
+          <dd>workIn has no ads and no analytics. Read the <a href="privacy.html">Privacy Policy</a>.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="closing wrap" aria-labelledby="closing-heading">
+    <h2 id="closing-heading">Let your new tab do more of the work</h2>
+    <p>Free. All you need is Chrome.</p>
+    <div class="cta">
+      <a class="btn" href="#install" data-store-link aria-disabled="true">Add to Chrome</a>
+      <p class="cta-note">Coming soon</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>© 2026 workIn</span>
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

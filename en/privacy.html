@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · workIn</title>
+<meta name="description" content="How the workIn Chrome extension handles your data: what it reads, where it is stored, and how it uses Google user data.">
+<meta name="color-scheme" content="light dark">
+<link rel="alternate" hreflang="zh-Hant" href="https://yunn0123.github.io/workin/privacy.html">
+<link rel="alternate" hreflang="en" href="https://yunn0123.github.io/workin/en/privacy.html">
+<link rel="icon" href="../workin.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="workIn home"><span class="logo" aria-hidden="true"></span>workIn</a>
+    <nav class="head-nav" aria-label="Main">
+      <a href="terms.html" class="hide-sm">Terms of Use</a>
+      <span class="lang" role="group" aria-label="Language">
+        <a href="../privacy.html" lang="zh-Hant" hreflang="zh-Hant">中文</a>
+        <a href="privacy.html" lang="en" hreflang="en" aria-current="page">English</a>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main class="doc">
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective date: <span class="ask">to be confirmed</span> · Last updated: December 2, 2026. If this translation differs from the Chinese version, the Chinese version prevails.</p>
+  <p class="draft">Draft, pending owner review. Highlighted items need the owner’s input.</p>
+
+  <h2>Summary</h2>
+  <ul>
+    <li><strong>workIn has no servers.</strong> Your to-dos, notes and settings are stored in Chrome's extension storage (chrome.storage) on your own computer. We cannot see them.</li>
+    <li><strong>Connecting Google is optional.</strong> When connected, your browser reads Google Calendar and Google Tasks directly from Google. The data is displayed only in your browser and is never sent to us or to any third party.</li>
+    <li><strong>Messaging tabs are read only to find unanswered messages.</strong> While a Slack, Messenger or other site you added is open, workIn reads the unread markers, conversation names and latest-message previews shown on screen. It does not read full chat history.</li>
+    <li><strong>We do not collect, analyze or sell any data</strong>, and workIn contains no ads or trackers.</li>
+  </ul>
+
+  <h2>Data workIn handles</h2>
+  <ul>
+    <li><strong>Content you create:</strong> to-dos, notes, tab labels, layout, settings and your chosen background image. Stored locally in chrome.storage.</li>
+    <li><strong>Open tabs:</strong> titles, URLs and favicons, used to list, organize, switch to and close tabs. Used in memory; tab labels you assign are stored locally.</li>
+    <li><strong>Messaging tab content:</strong> unread markers, conversation names and latest-message previews from Slack, Messenger and sites you add, used to build your reply list. Used in memory; your Done / Later / Ignore choices are stored locally.</li>
+    <li><strong>Media tabs:</strong> track title, artwork and progress, used to show playback controls. Used in memory.</li>
+    <li><strong>Floating button:</strong> on ordinary web pages (http/https), workIn shows one button at the edge of the page that opens the widgets you chose. It only places the button and does not read the page’s content. You can turn it off in settings. Its position, on/off setting and the widgets shown in its panel are stored locally in chrome.storage.</li>
+    <li><strong>Bookmarks:</strong> read from Chrome to show your bookmarks bar. Not copied.</li>
+    <li><strong>Site usage time (off by default):</strong> if you turn it on, time spent per site (domain) per day, used to sort tabs and show you your usage. Stored locally; you can clear it at any time.</li>
+    <li><strong>Right-click capture:</strong> selected text and the page URL when you choose “Add to to-dos / note / calendar”. Stored locally, or sent directly to Google if you add it to Google Calendar or Google Tasks.</li>
+    <li><strong>Search box input:</strong> text you type is sent to Google's search suggestion service to show suggestions, as Chrome's address bar does; submitting a search hands it to Google Search or your default search engine. Not stored by workIn.</li>
+  </ul>
+
+  <h2>Google user data</h2>
+  <p>workIn accesses your Google account only after you click “Connect Google” and consent on Google's screen. Sign-in uses Chrome's identity API; workIn never sees your Google password.</p>
+  <ul>
+    <li><strong>openid, email:</strong> show which account is connected and reconnect the same account later.</li>
+    <li><strong>Google Calendar (read-only):</strong> show your events in the calendar widget.</li>
+    <li><strong>Google Calendar events (create):</strong> requested separately only when you first use “Add to calendar”, to create the event you chose.</li>
+    <li><strong>Google Tasks (read and write):</strong> show your tasks and sync back the tasks you add, edit, complete or delete.</li>
+  </ul>
+  <p>Google data is fetched by your browser directly from Google APIs and is used only inside your browser. It is not sent to any server of ours (we have none) and is not shared with any third party. Access tokens are kept only in session memory (chrome.storage.session) and are cleared when the browser closes; only your account email and granted scopes are stored locally. Google data is not used for advertising, profiling, credit decisions or training AI/ML models, and no human reads it.</p>
+  <div class="callout">
+    <p>workIn's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. The use of information received from Google APIs will also adhere to the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy</a>, including the Limited Use requirements.</p>
+  </div>
+  <p>You can disconnect Google in workIn's settings at any time; workIn revokes the token and deletes the stored account info. You can also remove access at <a href="https://myaccount.google.com/permissions">your Google Account's third-party access page</a>.</p>
+
+  <h2>What we never do</h2>
+  <ul>
+    <li>Sell, rent or trade your data.</li>
+    <li>Send data to servers of our own, or use analytics, advertising or tracking services.</li>
+    <li>Use data for anything unrelated to workIn's single purpose: organizing your tabs, messages, schedule, to-dos and notes on the new tab page.</li>
+  </ul>
+
+  <h2>Retention and deletion</h2>
+  <p>Local data stays in your browser until you delete it. Removing the extension deletes all of workIn's local data. “Done” marks in the reply list are cleared automatically after 60 days.</p>
+
+  <h2>This website</h2>
+  <p>This site is a static page hosted on GitHub Pages. It uses no cookies, analytics or third-party fonts and collects nothing you type. GitHub may log technical information such as IP addresses under its <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>.</p>
+
+  <h2>Children, changes and contact</h2>
+  <p>workIn is not directed to children under 13. If our data practices change, we will update this page and its date, and announce material changes in an extension update. Questions: <span class="ask">contact email, to be provided by owner</span>.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>© 2026 workIn</span>
+    <nav aria-label="Footer">
+      <a href="./">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
